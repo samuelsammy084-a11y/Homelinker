@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Toaster } from "sonner";
 import Navbar from "./components/Navbar";
+import ChristmasDecorations from "./components/ChristmasDecorations";
 import CookieConsent from "./components/CookieConsent";
 import GoogleAnalyticsConsent from "./components/GoogleAnalyticsConsent";
 import "./globals.css";
@@ -196,6 +197,7 @@ export default function RootLayout({
         />
 
         <Navbar />
+        <ChristmasDecorations />
 
         <main className="flex-1">{children}</main>
 
