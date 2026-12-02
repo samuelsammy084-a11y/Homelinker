@@ -31,10 +31,10 @@ export default function ChristmasDecorations() {
         .hl-snow {
           position: absolute;
           top: -8vh;
-          color: rgba(255, 255, 255, 0.78);
+          color: rgba(201, 162, 39, 0.62);
           font-size: 15px;
           line-height: 1;
-          text-shadow: 0 1px 5px rgba(90, 90, 90, 0.16);
+          text-shadow: 0 1px 5px rgba(201, 162, 39, 0.18);
           animation: hl-snow-fall linear infinite;
           will-change: transform;
         }
@@ -55,7 +55,7 @@ export default function ChristmasDecorations() {
         .hl-christmas-corner {
           position: absolute;
           top: 76px;
-          opacity: 0.42;
+          opacity: 0.72;
           font-size: 14px;
           letter-spacing: 5px;
           filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.12));
@@ -67,7 +67,7 @@ export default function ChristmasDecorations() {
           top: 74px;
           font-size: 19px;
           letter-spacing: 0;
-          opacity: 0.55;
+          opacity: 0.78;
         }
 
         @keyframes hl-snow-fall {
