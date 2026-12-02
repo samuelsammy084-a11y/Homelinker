@@ -221,6 +221,18 @@ export default function Footer() {
           </Link>
         </div>
 
+        {/* TEMPORARY CHRISTMAS GREETING */}
+        <div className="relative mt-8 overflow-hidden rounded-[24px] border border-[#C9A227]/30 bg-gradient-to-r from-[#1B1B1B] via-[#242016] to-[#1B1B1B] px-5 py-7 text-center shadow-lg sm:mt-10 sm:px-8">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A227]/80 to-transparent" />
+          <p className="text-2xl" aria-hidden="true">🎄 ✨ 🎁 ✨ 🎄</p>
+          <h3 className="mt-3 text-xl font-black text-[#C9A227] sm:text-2xl">
+            Merry Christmas from HomeLinker
+          </h3>
+          <p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-gray-300">
+            May your next chapter begin with a place to call home. Wishing you and your loved ones a joyful festive season.
+          </p>
+        </div>
+
         {/* TRUST SECTION */}
         <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-4">
           <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
