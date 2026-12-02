@@ -112,14 +112,24 @@ export default function Navbar() {
           className="flex min-w-0 items-center gap-2"
           onClick={closeMenus}
         >
-          <Image
-            src="/images/logo/logo.png"
-            alt="HomeLinker Logo"
-            width={48}
-            height={48}
-            className="h-11 w-11 object-contain sm:h-12 sm:w-12"
-            priority
-          />
+          <span className="relative inline-flex h-11 w-11 shrink-0 items-center justify-center sm:h-12 sm:w-12">
+            <Image
+              src="/images/logo/logo.png"
+              alt="HomeLinker Logo"
+              width={48}
+              height={48}
+              className="h-11 w-11 object-contain sm:h-12 sm:w-12"
+              priority
+            />
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -top-1 left-2 z-10 h-5 w-7 -rotate-12"
+            >
+              <span className="absolute bottom-1 left-1 h-0 w-0 border-b-[17px] border-l-[12px] border-r-[12px] border-b-[#C62828] border-l-transparent border-r-transparent drop-shadow-sm" />
+              <span className="absolute bottom-0 left-0 h-2 w-7 rounded-full bg-white shadow-sm" />
+              <span className="absolute right-0 top-0 h-2.5 w-2.5 rounded-full bg-white shadow-sm" />
+            </span>
+          </span>
 
           <h1 className="text-xl font-extrabold tracking-tight sm:text-2xl">
             <span className="text-[#C9A227]">Home</span>
