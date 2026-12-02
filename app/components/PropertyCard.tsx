@@ -275,6 +275,12 @@ export default function PropertyCard({
           )}
         </div>
 
+        {/* TEMPORARY FESTIVE CARD ACCENT */}
+        <div className="pointer-events-none absolute right-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full border border-[#F8D36A]/50 bg-[#15120B]/80 px-2.5 py-1.5 text-[9px] font-bold tracking-wide text-[#F8D36A] shadow-lg backdrop-blur sm:text-[10px]">
+          <span aria-hidden="true">🎄</span>
+          Christmas Edition
+        </div>
+
         {/* PHOTO COUNT */}
         <div className="absolute bottom-3 right-3 z-10 rounded-full bg-black/65 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur">
           {displayImages.length}{" "}
