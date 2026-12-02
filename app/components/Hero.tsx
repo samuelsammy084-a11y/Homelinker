@@ -34,6 +34,13 @@ export default function Hero() {
           transition={{ duration: 0.45 }}
           className="w-full max-w-5xl"
         >
+          {/* Temporary Christmas welcome accent */}
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#C9A227]/35 bg-black/30 px-4 py-2 text-xs font-bold tracking-wide text-[#F8D36A] shadow-lg backdrop-blur-md sm:mb-5 sm:text-sm">
+            <span aria-hidden="true">🎄</span>
+            HomeLinker Christmas Edition
+            <span aria-hidden="true">✨</span>
+          </div>
+
           {/* Trust badge */}
           <div className="mx-auto inline-flex items-center gap-2 rounded-full border border-[#C9A227]/40 bg-black/25 px-3 py-1.5 text-[11px] font-semibold text-[#F8D36A] shadow-lg backdrop-blur-md sm:px-4 sm:py-2 sm:text-sm">
             <ShieldCheck size={14} />
@@ -52,6 +59,10 @@ export default function Hero() {
           <p className="mx-auto mt-4 max-w-[340px] text-sm leading-6 text-slate-200 sm:mt-6 sm:max-w-2xl sm:text-lg sm:leading-8">
             Find rooms, apartments and houses that match your budget and
             lifestyle.
+          </p>
+
+          <p className="mx-auto mt-2 max-w-[340px] text-xs font-semibold tracking-wide text-[#F8D36A] sm:mt-3 sm:max-w-2xl sm:text-sm">
+            Make room for new beginnings this festive season. ✨
           </p>
 
           {/* Mobile trust points */}
